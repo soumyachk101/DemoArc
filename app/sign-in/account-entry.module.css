@@ -1,0 +1,102 @@
+/*
+ * [INPUT]: Uses the shared document canvas, form controls, and keyboard focus styles.
+ * [OUTPUT]: Styles the dedicated account pages and their Google and email controls.
+ * [POS]: Applies the landing page's ivory and plum palette to account entry.
+ * [PROTOCOL]: Update this header on change, then check AGENTS.md
+ */
+:global(main):has(> .canvas) {
+  inline-size: 100%;
+  padding-block: 0;
+}
+
+.canvas {
+  --accent: #59365f;
+  --accent-strong: #412446;
+  --accent-wash: #eee6ed;
+  --focus-ring: var(--accent);
+  --ink: #302035;
+  --muted: #62545e;
+  --line: #cfc0c7;
+  --surface: #fffdfb;
+  min-block-size: calc(100svh - 4rem);
+  padding: clamp(2rem, 6vw, 5rem) var(--gutter);
+  background: #faf7f2;
+  color: var(--ink);
+}
+
+.sheet {
+  display: grid;
+  gap: 1.5rem;
+  inline-size: min(100%, 26rem);
+  margin-inline: auto;
+}
+
+.intro {
+  display: grid;
+  gap: .5rem;
+  padding-block-end: 1.25rem;
+  border-block-end: 1px solid var(--line);
+}
+
+.intro h1 {
+  color: var(--accent-strong);
+  font: 500 clamp(2.5rem, 5.5vw, 3.15rem)/1.06 ui-serif, Georgia, serif;
+  letter-spacing: -.045em;
+}
+
+.intro p, .switchMode { color: var(--muted); }
+
+.controls, .provider {
+  display: grid;
+  min-inline-size: 0;
+}
+
+.controls { gap: 1.1rem; }
+.provider { gap: .45rem; }
+
+.controls input:not([type=checkbox]) {
+  min-block-size: 2.95rem;
+  border-color: #887582;
+  background: var(--surface);
+  font-size: 1rem;
+  scroll-margin-block: 1rem;
+}
+
+.controls button { min-block-size: 2.95rem; }
+.controls .google:enabled { border-color: #887582; }
+.controls .google:enabled:active { background: #e5d8e2; }
+
+.notice {
+  padding: .6rem .8rem;
+  border-inline-start: .2rem solid var(--accent);
+  color: var(--ink);
+  background: var(--accent-wash);
+}
+
+.divider {
+  display: flex;
+  align-items: center;
+  gap: .8rem;
+  color: var(--muted);
+  font-size: .875rem;
+}
+
+.divider::before, .divider::after {
+  content: "";
+  flex: 1;
+  border-block-start: 1px solid var(--line);
+}
+
+.switchMode {
+  border-block-start: 1px solid var(--line);
+  padding-block-start: .6rem;
+  text-align: center;
+}
+
+.switchMode a {
+  display: inline-flex;
+  align-items: center;
+  min-block-size: 2.75rem;
+  color: var(--accent-strong);
+  font-weight: 650;
+}

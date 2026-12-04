@@ -1,0 +1,208 @@
+/*
+ * [INPUT]: Uses the root content width and gutter for the site masthead.
+ * [OUTPUT]: Frames the forked-path wordmark, section links, account action, and mobile disclosure.
+ * [POS]: Styles the shared SiteNavigation component.
+ * [PROTOCOL]: Update this header on change, then check AGENTS.md
+ */
+.header {
+  --focus-ring: #65345f;
+  --paper: #fffcf6;
+  --nav-plum: #492b46;
+  --nav-ink: #30282b;
+  --nav-rule: #d9cec4;
+  padding: clamp(.65rem, 1.3vw, 1rem) var(--gutter);
+  background: #f8f4eb;
+  color: var(--nav-ink);
+}
+
+.nav {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto;
+  align-items: center;
+  gap: 0 .65rem;
+  max-inline-size: var(--content-width);
+  margin-inline: auto;
+  padding: .4375rem clamp(.5rem, 1.4vw, 1rem);
+  border: 1px solid var(--nav-rule);
+  border-radius: .875rem;
+  background: var(--paper);
+  box-shadow: 0 2px 0 #e8e0d6;
+}
+
+.brand {
+  display: inline-flex;
+  align-items: center;
+  justify-self: start;
+  gap: .55rem;
+  min-block-size: 2.75rem;
+  color: var(--nav-ink);
+  font-family: Georgia, "Times New Roman", serif;
+  font-size: clamp(1.45rem, 2.4vw, 1.875rem);
+  font-weight: 700;
+  line-height: 1.15;
+  letter-spacing: -.065em;
+  text-decoration: none;
+}
+
+.brand:hover,
+.period {
+  color: var(--nav-plum);
+}
+
+.mark {
+  flex: none;
+  inline-size: clamp(1.875rem, 3vw, 2.25rem);
+  aspect-ratio: 1;
+  border-radius: .35rem .8rem .35rem .35rem;
+  background: var(--nav-plum);
+  color: var(--paper);
+}
+
+.toggle {
+  gap: .65rem;
+  justify-self: end;
+  min-block-size: 2.75rem;
+  padding: .45rem .875rem;
+  border: 1px solid #a28d99;
+  border-radius: .5rem;
+  background: var(--paper);
+  color: var(--nav-plum);
+  font-size: .875rem;
+}
+
+.toggle[aria-expanded="true"],
+.header .toggle:enabled:active {
+  background: var(--nav-plum);
+  color: var(--paper);
+}
+
+.menuIcon {
+  display: grid;
+  align-content: center;
+  gap: 4px;
+  inline-size: 14px;
+  block-size: 14px;
+}
+
+.menuIcon::before,
+.menuIcon::after {
+  content: "";
+  block-size: 2px;
+  background: currentColor;
+}
+
+.toggle[aria-expanded="true"] .menuIcon::before {
+  transform: translateY(3px) rotate(45deg);
+}
+
+.toggle[aria-expanded="true"] .menuIcon::after {
+  transform: translateY(-3px) rotate(-45deg);
+}
+
+.panel {
+  display: none;
+}
+
+.panel[data-expanded="true"] {
+  display: grid;
+  grid-column: 1 / -1;
+  gap: .625rem;
+  margin-block-start: .5rem;
+  padding-block: .5rem .25rem;
+  border-block-start: 1px solid var(--nav-rule);
+}
+
+.productLinks {
+  display: grid;
+  gap: .25rem;
+}
+
+.accountLinks {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: flex-end;
+  align-items: center;
+  gap: .5rem;
+  padding-block-start: .625rem;
+  border-block-start: 1px solid var(--nav-rule);
+}
+
+.panel a {
+  display: inline-flex;
+  align-items: center;
+  min-inline-size: 2.75rem;
+  min-block-size: 2.75rem;
+  padding: .45rem .75rem;
+  border-radius: .375rem;
+  color: var(--nav-ink);
+  font-size: .9375rem;
+  font-weight: 550;
+  line-height: 1.3;
+  text-decoration: none;
+}
+
+.accountLinks a {
+  justify-content: center;
+}
+
+.panel .action {
+  padding-inline: 1.125rem;
+  border-radius: .5rem;
+  background: var(--nav-plum);
+  color: var(--paper);
+  font-weight: 650;
+}
+
+.header :is(a, button):focus-visible {
+  outline: 3px solid var(--focus-ring);
+  outline-offset: 2px;
+}
+
+@media (hover: hover) and (pointer: fine) {
+  .panel a:hover,
+  .header .toggle:enabled:hover {
+    background: #f0e7e4;
+    color: var(--nav-plum);
+  }
+
+  .panel .action:hover {
+    background: #62375b;
+    color: var(--paper);
+  }
+}
+
+.panel a:active { background: #e7d9df; }
+.panel .action:active { background: #372135; }
+
+@media (min-width: 48rem) {
+  .nav {
+    grid-template-columns: minmax(0, 1fr) auto minmax(0, 1fr);
+  }
+
+  .toggle { display: none; }
+  .panel,
+  .panel[data-expanded="true"] { display: contents; }
+
+  .productLinks {
+    display: flex;
+    align-items: center;
+    gap: clamp(.125rem, .65vw, .625rem);
+  }
+
+  .accountLinks {
+    justify-self: end;
+    flex-wrap: nowrap;
+    gap: .25rem;
+    padding-block-start: 0;
+    padding-inline-start: clamp(.5rem, 1.2vw, 1rem);
+    border-block-start: 0;
+    border-inline-start: 1px solid var(--nav-rule);
+  }
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .menuIcon::before,
+  .menuIcon::after { transition: transform 140ms ease-out; }
+
+  .panel a { transition: background-color 120ms ease-out; }
+}

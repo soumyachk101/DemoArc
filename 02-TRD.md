@@ -1,0 +1,13 @@
+# Technical requirements and architecture
+## Shape
+One TypeScript monolith using a React web framework with server-owned routes and UI, PostgreSQL, typed runtime validation and a managed or local auth adapter. Prefer a single deployable image; stack versions are implementation choices to verify and pin. No workers, queue or object storage needed at pilot scale. JSON contracts use draft 2020-12.
+Browser → public run / authenticated editor → authorization and run service → PostgreSQL. The browser sends only step actions; it never chooses next state or sees hidden admin fields. A simulation runs as data through a finite graph, never user code.
+## Module boundaries
+auth/session (identity, invite redemption); events (organizer, membership); demos (draft, publish, visibility); runner (pure validation, next-state function); telemetry (allowlisted counters); web (accessible editor and player). Keep persistence and auth out of the pure runner so it is unit-testable.
+## State
+Demo: draft → published → unpublished → published; archive terminal, no slug reuse. Event status draft/open/closed. Closing freezes new invites and directory publication changes by builders; existing public demos stay live unless separately unpublished. An organizer can still take down a demo. Draft updates require an expected version. Publish transaction validates draft, inserts immutable revision, updates pointer, writes audit.
+Run: active → completed, invalidated, or expired. Starting pins a published revision, 30-minute lifetime. Unpublish and archive force invalidate active runs; republish after take-down never resurrects old runs. Rate limits are shared across instances. Anonymous run token is opaque, high-entropy, stored hashed, browser cookie scoped to the demo route, and never in query strings.
+## Graph validation
+Require one start, existing edge targets, unique step and local option IDs, no cycles, no unreachable step, every reachable branch to terminal outcome, and max 12 nodes. Explain steps have one 'continue' action; choice/sample steps map selected option to edge; outcome has no action. Server validates max document size 32 KiB and plain text length, and disallows HTML. Fail closed on unsupported contract version.
+## Failure and concurrency
+Use a transaction and version checks for writes. Lock order demo → run when both are needed, so unpublish and actions agree. Action replay checks receipt first after visibility/lease authorization; same key+same action returns same receipt, same key+different action conflicts. New run after a transient response can be retried through an opaque request id. No success without commit. Prefer explicit state over automatic mutation retries.

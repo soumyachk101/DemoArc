@@ -1,0 +1,246 @@
+/*
+ * [INPUT]: Uses the shared surface, canvas, ink, line, and accent tokens.
+ * [OUTPUT]: Styles the draft editor, private preview, publication, and graph summary.
+ * [POS]: Keeps studio layout local and places the runner inside the preview panel.
+ * [PROTOCOL]: Update this header on change, then check AGENTS.md
+ */
+.studio,
+.columns,
+.companion {
+  display: grid;
+  gap: 1rem;
+  min-inline-size: 0;
+}
+
+.columns {
+  grid-template-columns: minmax(0, 1fr);
+  align-items: start;
+}
+
+.header {
+  display: grid;
+  gap: .45rem;
+  justify-items: start;
+  padding-block-end: .75rem;
+  border-block-end: 1px solid var(--line);
+}
+
+.header nav {
+  gap: .15rem .75rem;
+}
+
+.header h1 {
+  font-size: clamp(2.2rem, 5vw, 3.35rem);
+}
+
+.panel {
+  position: relative;
+  display: grid;
+  gap: .85rem;
+  min-inline-size: 0;
+  padding: clamp(.95rem, 2.3vw, 1.5rem);
+  border: 1px solid var(--line);
+  border-radius: .8rem;
+  background: var(--surface);
+  overflow-wrap: anywhere;
+}
+
+.editor {
+  gap: 1rem;
+}
+
+.editorBar,
+.panelHeading,
+.actions {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: .5rem .75rem;
+  min-inline-size: 0;
+}
+
+.editorBar,
+.panelHeading {
+  justify-content: space-between;
+}
+
+.editorBar {
+  padding-block-end: .85rem;
+  border-block-end: 1px solid var(--line);
+  background: var(--surface);
+}
+
+.editorBar > :is(.note, .error) {
+  flex-basis: 100%;
+}
+
+.studio button {
+  max-inline-size: 100%;
+  overflow-wrap: anywhere;
+}
+
+.actionLink {
+  display: inline-flex;
+  align-items: center;
+  min-block-size: 2.75rem;
+  padding-block: .45rem;
+  font-weight: 650;
+}
+
+.note {
+  color: var(--muted);
+  font-size: .875rem;
+}
+
+.error {
+  color: var(--error);
+  font-size: .9rem;
+  font-weight: 650;
+}
+
+.note:empty,
+.error:empty {
+  position: absolute;
+}
+
+.fields,
+.field,
+.step,
+.option,
+.publicLink,
+.review,
+.previewFrame {
+  display: grid;
+  gap: .7rem;
+  min-inline-size: 0;
+}
+
+.fields {
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 10rem), 1fr));
+  align-items: start;
+}
+
+.field {
+  gap: .3rem;
+}
+
+.step,
+.option {
+  padding: .75rem;
+  border: 1px solid var(--line);
+  border-radius: .6rem;
+}
+
+.step {
+  background: var(--canvas);
+}
+
+.option {
+  background: var(--surface);
+}
+
+.step legend,
+.option legend {
+  padding-inline: .35rem;
+  color: var(--accent-strong);
+  font-weight: 700;
+}
+
+.option legend,
+.studio label {
+  font-size: .875rem;
+}
+
+.studio :is(input, select, textarea) {
+  font-size: 1rem;
+  font-weight: 450;
+}
+
+.studio textarea {
+  min-block-size: 5rem;
+}
+
+.step[data-invalid="true"],
+.option[data-invalid="true"] {
+  border-color: var(--error);
+}
+
+.state,
+.disclosure {
+  border-radius: .35rem;
+  background: var(--accent-wash);
+  color: var(--accent-strong);
+  font-size: .875rem;
+  font-weight: 650;
+}
+
+.state {
+  padding: .25rem .5rem;
+}
+
+.disclosure {
+  justify-self: start;
+  padding: .35rem .55rem;
+}
+
+.previewFrame,
+.publicLink,
+.review {
+  padding: .8rem;
+  border: 1px solid var(--line);
+  border-radius: .55rem;
+  background: var(--canvas);
+}
+
+.previewFrame h2 {
+  font-size: 1.2rem;
+}
+
+.archive {
+  border-block-start: 1px solid var(--line);
+}
+
+.archive summary {
+  font-size: .875rem;
+  font-weight: 650;
+}
+
+.studio button.destructive {
+  color: var(--error);
+}
+
+.graph {
+  padding-inline-start: 1.4rem;
+}
+
+.graph > li {
+  padding-block-end: .6rem;
+  border-block-start: 1px solid var(--line);
+}
+
+.graph > li:last-child {
+  padding-block-end: 0;
+}
+
+.routes {
+  padding-inline-start: 1.05rem;
+  color: var(--muted);
+  font-size: .875rem;
+}
+
+@media (min-width: 51rem) {
+  .columns {
+    grid-template-columns: minmax(0, 1.45fr) minmax(0, 1fr);
+  }
+
+  .editorBar {
+    position: sticky;
+    z-index: 1;
+    inset-block-start: 0;
+    padding-block-start: .55rem;
+  }
+
+  .editor :is(input, select, textarea, fieldset) {
+    scroll-margin-block-start: 7rem;
+  }
+}

@@ -1,0 +1,45 @@
+{
+  "version": 1,
+  "title": "Try a simulated scam report",
+  "disclosure": "Interactive simulation · sample data only",
+  "start": "intro",
+  "steps": [
+    {
+      "id": "intro",
+      "kind": "explain",
+      "title": "A suspicious message",
+      "body": "Try a fictional reporting workflow without uploading anything.",
+      "next": "evidence"
+    },
+    {
+      "id": "evidence",
+      "kind": "sample",
+      "title": "Choose sample evidence",
+      "body": "Pick one fictional message.",
+      "options": [
+        {
+          "id": "no-context",
+          "label": "Text-only warning",
+          "next": "needs-review"
+        },
+        {
+          "id": "with-context",
+          "label": "Warning with sample sender and timestamp",
+          "next": "ready-to-review"
+        }
+      ]
+    },
+    {
+      "id": "needs-review",
+      "kind": "outcome",
+      "title": "Context missing",
+      "body": "This simulated record asks for sender and timestamp before a human reviews it."
+    },
+    {
+      "id": "ready-to-review",
+      "kind": "outcome",
+      "title": "Ready for review",
+      "body": "The sample sender and timestamp are captured. No report was submitted and no real person was contacted."
+    }
+  ]
+}

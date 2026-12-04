@@ -1,0 +1,784 @@
+- generic [ref=e3]:
+  - generic [ref=e4]:
+    - region "Notifications" [ref=e5]:
+      - link "Desktop preview DrishtiNet Desktop for macOS Apple Silicon and Windows x64. View platform status" [ref=e6] [cursor=pointer]:
+        - /url: /docs/platform-scope
+        - generic [ref=e7]: Desktop preview
+        - generic [ref=e8]: DrishtiNet Desktop for macOS Apple Silicon and Windows x64.
+        - generic [ref=e9]: View platform status
+    - banner "Main navigation":
+      - generic [ref=e12]:
+        - link "DrishtiNet" [ref=e13] [cursor=pointer]:
+          - /url: "#hero"
+        - navigation [ref=e15]:
+          - button "Desktop" [ref=e16] [cursor=pointer]
+          - button "Workflows" [ref=e19] [cursor=pointer]
+          - link "Platform status" [ref=e22] [cursor=pointer]:
+            - /url: /docs/platform-scope
+          - link "Browser console" [ref=e23] [cursor=pointer]:
+            - /url: /docs/browser-console
+          - link "Docs" [ref=e24] [cursor=pointer]:
+            - /url: /docs/introduction
+        - generic [ref=e25]:
+          - link "Documentation" [ref=e26] [cursor=pointer]:
+            - /url: /docs/introduction
+          - link "Downloads" [ref=e27] [cursor=pointer]:
+            - /url: /docs/downloads
+        - generic:
+          - generic:
+            - generic:
+              - generic:
+                - generic:
+                  - generic:
+                    - link "Desktop setup Find installation steps and platform guides for the desktop app. Read the desktop guide":
+                      - /url: /docs/desktop-setup
+                      - generic:
+                        - generic: Desktop setup
+                        - paragraph: Find installation steps and platform guides for the desktop app.
+                        - generic: Read the desktop guide
+                    - generic:
+                      - link "macOS Apple Silicon Read the Apple Silicon internal build guide.":
+                        - /url: /docs/apple-silicon-build
+                        - generic:
+                          - generic: macOS Apple Silicon
+                          - paragraph: Read the Apple Silicon internal build guide.
+                      - link "Windows x64 Read the Windows x64 tester build guide.":
+                        - /url: /docs/windows-tester-build
+                        - generic:
+                          - generic: Windows x64
+                          - paragraph: Read the Windows x64 tester build guide.
+                      - link "Platform availability See current capabilities and qualification status.":
+                        - /url: /docs/platform-scope
+                        - generic:
+                          - generic: Platform availability
+                          - paragraph: See current capabilities and qualification status.
+                      - link "Getting started Verify your desktop installation in minutes.":
+                        - /url: /docs/windows-tester-checklist
+                        - generic:
+                          - generic: Getting started
+                          - paragraph: Verify your desktop installation in minutes.
+                      - link "Local workspace Open your security workspace offline.":
+                        - /url: /docs/local-workspace
+                        - generic:
+                          - generic: Local workspace
+                          - paragraph: Open your security workspace offline.
+                      - link "Web console Access organization inventory and exposure paths.":
+                        - /url: /docs/browser-console
+                        - generic:
+                          - generic: Web console
+                          - paragraph: Access organization inventory and exposure paths.
+                      - link "Release notes Read the latest desktop release notes.":
+                        - /url: /docs/release-notes
+                        - generic:
+                          - generic: Release notes
+                          - paragraph: Read the latest desktop release notes.
+                      - link "Security & updates Review code-signing and update verification.":
+                        - /url: /docs/distribution
+                        - generic:
+                          - generic: Security & updates
+                          - paragraph: Review code-signing and update verification.
+                  - generic:
+                    - generic: Resources
+                    - generic:
+                      - link "Documentation":
+                        - /url: /docs/introduction
+                      - link "Desktop guide":
+                        - /url: /docs/desktop-setup
+                      - link "Feature matrix":
+                        - /url: /docs/feature-parity
+                      - link "Feature availability":
+                        - /url: /docs/build-status
+                - generic:
+                  - generic:
+                    - generic:
+                      - generic:
+                        - link "Review inventory":
+                          - /url: /docs/local-workspace
+                        - link "Monitor an interface":
+                          - /url: /docs/interface-monitoring
+                        - link "Import a capture":
+                          - /url: /docs/capture-and-reports
+                        - link "Inspect a forecast":
+                          - /url: /docs/forecast-model
+                        - link "Explore connections":
+                          - /url: /docs/evidence-graph
+                        - link "Export a report":
+                          - /url: /docs/capture-and-reports
+                      - link "All workflows":
+                        - /url: "#use-cases"
+                    - generic:
+                      - generic:
+                        - generic:
+                          - generic:
+                            - generic: Local workspace
+                            - generic: Inventory
+                            - generic: Stored assets
+                      - generic:
+                        - generic:
+                          - generic: Review inventory
+                          - paragraph: Browse the assets saved in your workspace.
+                        - link "Read guide":
+                          - /url: /docs/local-workspace
+  - main [ref=e28]:
+    - generic [ref=e30]:
+      - generic [ref=e31]:
+        - link "Desktop guide · Setup and platform availability" [ref=e32] [cursor=pointer]:
+          - /url: /docs/desktop-setup
+          - generic [ref=e33]: Desktop guide
+          - generic [ref=e34]: · Setup and platform availability
+        - heading "Review network evidence offline with DrishtiNet" [level=1] [ref=e37]
+        - generic [ref=e38]:
+          - link "Downloads" [ref=e39] [cursor=pointer]:
+            - /url: /docs/downloads
+          - generic [ref=e40]:
+            - generic [ref=e41]:
+              - link "Documentation" [ref=e42] [cursor=pointer]:
+                - /url: /docs/introduction
+              - button "Documentation links" [ref=e47] [cursor=pointer]
+            - generic:
+              - generic:
+                - button "Set up"
+                - button "Use the app"
+              - generic:
+                - link "Desktop guide Start with the platform overview. Open":
+                  - /url: /docs/desktop-setup
+                  - generic:
+                    - generic: Desktop guide
+                    - generic: Start with the platform overview.
+                  - generic: Open
+                - link "Download for macOS Install DrishtiNet on Apple Silicon. Open":
+                  - /url: /docs/apple-silicon-build
+                  - generic:
+                    - generic: Download for macOS
+                    - generic: Install DrishtiNet on Apple Silicon.
+                  - generic: Open
+                - link "Download for Windows Install DrishtiNet on Windows x64. Open":
+                  - /url: /docs/windows-tester-build
+                  - generic:
+                    - generic: Download for Windows
+                    - generic: Install DrishtiNet on Windows x64.
+                  - generic: Open
+              - generic:
+                - button "Copy desktop guide link"
+      - generic [ref=e51]:
+        - generic [ref=e52]:
+          - button "Inventory" [ref=e53] [cursor=pointer]
+          - button "Graph" [ref=e59] [cursor=pointer]
+          - button "Forecast" [ref=e67] [cursor=pointer]
+          - button "Monitor" [ref=e72] [cursor=pointer]
+          - button "Reports" [ref=e77] [cursor=pointer]
+        - generic [ref=e83]:
+          - textbox "Filter inventory preview" [ref=e87]:
+            - /placeholder: Filter inventory preview (e.g. Assets in a fresh workspace)
+          - button "Refresh preview" [ref=e88] [cursor=pointer]
+        - generic [ref=e92]:
+          - generic [ref=e93]:
+            - generic [ref=e94]: Local Workspace Inventory
+            - generic [ref=e97]: 4 assets · offline SQLite
+          - generic [ref=e98]:
+            - generic [ref=e99]:
+              - generic [ref=e100]:
+                - generic [ref=e101]: edge-gateway
+                - generic [ref=e102]: DMZ · en0
+              - generic [ref=e103]:
+                - generic [ref=e106]: "78"
+                - generic [ref=e107]: Exposed
+            - generic [ref=e108]:
+              - generic [ref=e109]:
+                - generic [ref=e110]: auth-api
+                - generic [ref=e111]: Core · TLS
+              - generic [ref=e112]:
+                - generic [ref=e115]: "42"
+                - generic [ref=e116]: Monitored
+            - generic [ref=e117]:
+              - generic [ref=e118]:
+                - generic [ref=e119]: sqlite-vault
+                - generic [ref=e120]: Local · Keychain
+              - generic [ref=e121]:
+                - generic [ref=e124]: "12"
+                - generic [ref=e125]: Protected
+            - generic [ref=e126]:
+              - generic [ref=e127]:
+                - generic [ref=e128]: ingress-proxy
+                - generic [ref=e129]: DMZ · 443
+              - generic [ref=e130]:
+                - generic [ref=e133]: "61"
+                - generic [ref=e134]: Review
+    - generic [ref=e137]:
+      - heading "Find builds and desktop resources." [level=2] [ref=e139]
+      - generic [ref=e141]:
+        - link "Downloads" [ref=e142] [cursor=pointer]:
+          - /url: /docs/downloads
+        - link "Desktop guide" [ref=e144] [cursor=pointer]:
+          - /url: /docs/desktop-setup
+        - link "macOS Apple Silicon" [ref=e146] [cursor=pointer]:
+          - /url: /docs/apple-silicon-build
+        - link "Windows x64" [ref=e148] [cursor=pointer]:
+          - /url: /docs/windows-tester-build
+        - link "Platform availability" [ref=e150] [cursor=pointer]:
+          - /url: /docs/platform-scope
+        - link "Monitoring" [ref=e152] [cursor=pointer]:
+          - /url: /docs/interface-monitoring
+        - link "Recovery" [ref=e154] [cursor=pointer]:
+          - /url: /docs/storage-and-recovery
+        - link "Release notes" [ref=e156] [cursor=pointer]:
+          - /url: /docs/release-notes
+        - link "Web console" [ref=e158] [cursor=pointer]:
+          - /url: /docs/browser-console
+        - link "Downloads" [ref=e160] [cursor=pointer]:
+          - /url: /docs/downloads
+        - link "Desktop guide" [ref=e162] [cursor=pointer]:
+          - /url: /docs/desktop-setup
+        - link "macOS Apple Silicon" [ref=e164] [cursor=pointer]:
+          - /url: /docs/apple-silicon-build
+        - link "Windows x64" [ref=e166] [cursor=pointer]:
+          - /url: /docs/windows-tester-build
+        - link "Platform availability" [ref=e168] [cursor=pointer]:
+          - /url: /docs/platform-scope
+        - link "Monitoring" [ref=e170] [cursor=pointer]:
+          - /url: /docs/interface-monitoring
+        - link "Recovery" [ref=e172] [cursor=pointer]:
+          - /url: /docs/storage-and-recovery
+        - link "Release notes" [ref=e174] [cursor=pointer]:
+          - /url: /docs/release-notes
+        - link "Web console" [ref=e176] [cursor=pointer]:
+          - /url: /docs/browser-console
+    - generic [ref=e178]:
+      - generic [ref=e181]:
+        - heading "From stored evidence to a reviewable workspace." [level=2] [ref=e182]: From stored evidenceto a reviewable workspace.
+        - paragraph [ref=e183]: Explore what the desktop app can do with your local network data. Each workflow shows its live view, steps and platform availability.
+      - generic [ref=e186]:
+        - generic [ref=e187]:
+          - button "Review inventory Browse the assets stored in your workspace." [ref=e188] [cursor=pointer]:
+            - generic [ref=e193]:
+              - generic [ref=e194]: Review inventory
+              - paragraph [ref=e199]: Browse the assets stored in your workspace.
+          - button "Monitor an interface Record byte and packet counts after consent." [ref=e200] [cursor=pointer]:
+            - generic [ref=e205]:
+              - generic [ref=e206]: Monitor an interface
+              - paragraph [ref=e208]: Record byte and packet counts after consent.
+          - button "Import a capture Open a flow CSV with the native file picker." [ref=e209] [cursor=pointer]:
+            - generic [ref=e214]:
+              - generic [ref=e215]: Import a capture
+              - paragraph [ref=e217]: Open a flow CSV with the native file picker.
+          - button "Inspect a forecast Review forecast scores and evidence coverage." [ref=e218] [cursor=pointer]:
+            - generic [ref=e223]:
+              - generic [ref=e224]: Inspect a forecast
+              - paragraph [ref=e226]: Review forecast scores and evidence coverage.
+          - button "Explore connections View the topology built from stored asset links." [ref=e227] [cursor=pointer]:
+            - generic [ref=e232]:
+              - generic [ref=e233]: Explore connections
+              - paragraph [ref=e235]: View the topology built from stored asset links.
+          - button "Export a report Save a local HTML workspace summary." [ref=e236] [cursor=pointer]:
+            - generic [ref=e241]:
+              - generic [ref=e242]: Export a report
+              - paragraph [ref=e244]: Save a local HTML workspace summary.
+        - generic [ref=e246]:
+          - generic [ref=e247]:
+            - generic [ref=e248]:
+              - generic [ref=e253]: Review inventory
+              - generic [ref=e257]: macOS · Windows
+            - link "Read guide" [ref=e258] [cursor=pointer]:
+              - /url: /docs/local-workspace
+          - generic [ref=e262]:
+            - button "Live preview" [ref=e263] [cursor=pointer]
+            - button "Workflow steps" [ref=e264] [cursor=pointer]
+            - button "Inputs & scope" [ref=e265] [cursor=pointer]
+          - generic [ref=e266]:
+            - generic [ref=e267]:
+              - generic [ref=e268]:
+                - generic [ref=e269]: Saved Workspace Assets
+                - generic [ref=e270]: 3 active nodes
+              - generic [ref=e271]:
+                - generic [ref=e272]:
+                  - generic [ref=e273]: gateway-01.local
+                  - generic [ref=e274]: Ingress
+                - generic [ref=e275]:
+                  - generic [ref=e276]: 74 / 100
+                  - generic [ref=e277]: Review
+              - generic [ref=e278]:
+                - generic [ref=e279]:
+                  - generic [ref=e280]: identity-svc
+                  - generic [ref=e281]: Auth
+                - generic [ref=e282]:
+                  - generic [ref=e283]: 38 / 100
+                  - generic [ref=e284]: Healthy
+              - generic [ref=e285]:
+                - generic [ref=e286]:
+                  - generic [ref=e287]: evidence-db
+                  - generic [ref=e288]: SQLite
+                - generic [ref=e289]:
+                  - generic [ref=e290]: 10 / 100
+                  - generic [ref=e291]: Encrypted
+            - generic [ref=e292]:
+              - generic [ref=e293]: "Platform scope: macOS · Windows"
+              - generic [ref=e294]: Offline Desktop App
+          - generic [ref=e295]:
+            - link "Read the review inventory guide →" [ref=e296] [cursor=pointer]:
+              - /url: /docs/local-workspace
+            - button "Copy workflow guide link" [ref=e297] [cursor=pointer]
+    - generic [ref=e301]:
+      - generic [ref=e304]:
+        - heading "From flow capture to local evidence." [level=2] [ref=e305]
+        - paragraph [ref=e306]: On Apple Silicon, review a flow CSV with the bundled engine and save the result in your workspace.
+      - generic [ref=e307]:
+        - generic [ref=e308]:
+          - generic [ref=e310]:
+            - generic [ref=e311]: CSV
+            - paragraph [ref=e312]: Import a local flow capture.
+          - generic [ref=e445]:
+            - generic [ref=e446]:
+              - generic [ref=e447]: capture.csv
+              - generic [ref=e448]:
+                - generic [ref=e449]: Example
+                - button "Replay" [ref=e450] [cursor=pointer]
+            - generic [ref=e454]:
+              - generic [ref=e455]:
+                - generic [ref=e456]:
+                  - generic [ref=e457]: "01"
+                  - generic [ref=e459]: Choose a flow CSV
+                - generic [ref=e460]: Native picker
+              - generic [ref=e461]:
+                - generic [ref=e462]:
+                  - generic [ref=e463]: "02"
+                  - generic [ref=e465]: Read the capture
+                - generic [ref=e466]: Local file
+              - generic [ref=e467]:
+                - generic [ref=e468]:
+                  - generic [ref=e469]: "03"
+                  - generic [ref=e471]: Evaluate the capture
+                - generic [ref=e472]: Local model
+              - generic [ref=e473]:
+                - generic [ref=e474]:
+                  - generic [ref=e475]: "04"
+                  - generic [ref=e477]: Save the result
+                - generic [ref=e478]: Workspace
+              - generic [ref=e479]:
+                - generic [ref=e480]: Capture forecast saved
+                - generic [ref=e483]: Local workspace
+        - generic [ref=e528]:
+          - generic [ref=e530]:
+            - heading "Choose the file" [level=3] [ref=e531]
+            - paragraph [ref=e532]: Use the native picker to select the flow CSV you want to review.
+          - generic [ref=e534]:
+            - heading "Review the evidence" [level=3] [ref=e535]
+            - paragraph [ref=e536]: See the observed flow and window counts beside the forecast scores.
+          - generic [ref=e538]:
+            - heading "Save a local report" [level=3] [ref=e539]
+            - paragraph [ref=e540]: Export a redacted HTML summary through the native save dialog.
+    - generic [ref=e541]:
+      - generic [ref=e543]:
+        - generic [ref=e544]:
+          - heading "Set up your desktop workspace." [level=2] [ref=e545]
+          - paragraph [ref=e546]: Install the desktop app or sign in to the web console.
+        - generic [ref=e548]:
+          - generic [ref=e549]:
+            - generic [ref=e555]:
+              - button "macOS (Apple Silicon)" [ref=e556] [cursor=pointer]
+              - button "Windows (x64)" [ref=e557] [cursor=pointer]
+              - button "First launch" [ref=e558] [cursor=pointer]
+            - generic [ref=e559]:
+              - link "Guide" [ref=e560] [cursor=pointer]:
+                - /url: /docs/desktop-setup
+              - link "Platforms" [ref=e561] [cursor=pointer]:
+                - /url: /docs/platform-scope
+              - link "Downloads" [ref=e562] [cursor=pointer]:
+                - /url: /docs/downloads
+              - button "Copy setup" [ref=e563] [cursor=pointer]
+          - generic [ref=e567]:
+            - generic [ref=e568]: 1. Obtain the internal Apple Silicon DMG and checksum through the tester handoff.
+            - generic [ref=e569]: 2. Verify the checksum, then open the disk image and copy DrishtiNet into Applications.
+            - generic [ref=e570]: 3. Launch DrishtiNet from Applications or Spotlight.
+      - generic [ref=e571]:
+        - generic [ref=e572]:
+          - generic [ref=e575]:
+            - generic [ref=e576]:
+              - heading "macOS Apple Silicon" [level=3] [ref=e577]
+              - link "Explore" [ref=e578] [cursor=pointer]:
+                - /url: /docs/apple-silicon-build
+            - paragraph [ref=e582]: The internal build includes a local workspace, CSV import, monitoring and HTML export.
+            - generic [ref=e583]:
+              - generic [ref=e584]: Internal DMG
+              - generic [ref=e585]: Local workspace
+          - generic [ref=e592]:
+            - generic [ref=e593]:
+              - heading "Windows x64" [level=3] [ref=e594]
+              - link "Explore" [ref=e595] [cursor=pointer]:
+                - /url: /docs/windows-tester-build
+            - paragraph [ref=e599]: The x64 tester build covers engine status, Inventory, Graph and Diagnostics. Native installer qualification is pending.
+            - generic [ref=e600]:
+              - generic [ref=e601]: Tester build
+              - generic [ref=e602]: Local workspace
+          - generic [ref=e609]:
+            - generic [ref=e610]:
+              - heading "Web console" [level=3] [ref=e611]
+              - link "Explore" [ref=e612] [cursor=pointer]:
+                - /url: /docs/browser-console
+            - paragraph [ref=e616]: Sign in to the DrishtiNet web console for organization-scoped inventory, findings and ranked exposure paths.
+            - generic [ref=e617]:
+              - generic [ref=e618]: Web workspace
+              - generic [ref=e619]: Team access
+              - generic [ref=e620]: Organization inventory
+          - generic [ref=e627]:
+            - generic [ref=e628]:
+              - heading "Platform roadmap" [level=3] [ref=e629]
+              - link "Explore" [ref=e630] [cursor=pointer]:
+                - /url: /docs/platform-scope
+            - paragraph [ref=e634]: See current build targets and what remains to qualify.
+            - generic [ref=e635]:
+              - generic [ref=e636]: macOS Intel
+              - generic [ref=e637]: Linux x64
+        - generic [ref=e643]:
+          - generic [ref=e644]: More guides
+          - generic [ref=e646]:
+            - link "Desktop guide" [ref=e647] [cursor=pointer]:
+              - /url: /docs/desktop-setup
+            - link "Getting started" [ref=e648] [cursor=pointer]:
+              - /url: /docs/windows-tester-checklist
+            - link "Platform scope" [ref=e649] [cursor=pointer]:
+              - /url: /docs/platform-scope
+            - link "Release notes" [ref=e650] [cursor=pointer]:
+              - /url: /docs/release-notes
+            - link "Feature availability" [ref=e651] [cursor=pointer]:
+              - /url: /docs/build-status
+            - link "Workspace diagnostics" [ref=e652] [cursor=pointer]:
+              - /url: /docs/diagnostics
+            - link "Desktop guide" [ref=e653] [cursor=pointer]:
+              - /url: /docs/desktop-setup
+            - link "Getting started" [ref=e654] [cursor=pointer]:
+              - /url: /docs/windows-tester-checklist
+            - link "Platform scope" [ref=e655] [cursor=pointer]:
+              - /url: /docs/platform-scope
+            - link "Release notes" [ref=e656] [cursor=pointer]:
+              - /url: /docs/release-notes
+            - link "Feature availability" [ref=e657] [cursor=pointer]:
+              - /url: /docs/build-status
+            - link "Workspace diagnostics" [ref=e658] [cursor=pointer]:
+              - /url: /docs/diagnostics
+    - generic [ref=e659]:
+      - generic [ref=e662]:
+        - heading "Work with the evidence you have." [level=2] [ref=e663]
+        - paragraph [ref=e664]: Review stored connections, local observations and imported captures in one workspace.
+      - generic [ref=e666]:
+        - generic [ref=e669]:
+          - heading "Import a flow capture" [level=3] [ref=e670]
+          - paragraph [ref=e671]: Select a flow CSV on macOS and review its saved workspace result.
+        - generic [ref=e678]:
+          - heading "Follow recorded links" [level=3] [ref=e679]
+          - paragraph [ref=e680]: Use the Graph view to see how assets in your workspace connect.
+        - generic [ref=e687]:
+          - heading "Review a forecast" [level=3] [ref=e688]
+          - paragraph [ref=e689]: Inspect model steps, input coverage and scores from the bundled local model.
+        - generic [ref=e696]:
+          - heading "Read monitoring history" [level=3] [ref=e697]
+          - paragraph [ref=e698]: Review saved counters for a consented interface. History distinguishes a measured zero from a gap.
+        - generic [ref=e705]:
+          - heading "Review stored evidence" [level=3] [ref=e706]
+          - paragraph [ref=e707]: Inspect bounded reachability and the coverage behind an exposure estimate.
+        - generic [ref=e714]:
+          - heading "Share a workspace report" [level=3] [ref=e715]
+          - paragraph [ref=e716]: Export an HTML summary from your desktop workspace to a file you choose.
+    - generic [ref=e721]:
+      - generic [ref=e723]:
+        - heading "Keep evidence on your device." [level=2] [ref=e724]
+        - link "Read the desktop guide" [ref=e725] [cursor=pointer]:
+          - /url: /docs/desktop-setup
+      - generic [ref=e727]:
+        - generic [ref=e729]:
+          - generic [ref=e730]:
+            - heading "Account-free workspace" [level=3] [ref=e734]
+            - paragraph [ref=e735]: The desktop app starts its bundled engine and reads evidence from local SQLite.
+          - link "Explore the workspace" [ref=e737] [cursor=pointer]:
+            - /url: /docs/local-workspace
+        - generic [ref=e739]:
+          - generic [ref=e740]:
+            - heading "Native consent" [level=3] [ref=e744]
+            - paragraph [ref=e745]: Choose one interface before the macOS app records byte and packet counts.
+          - link "Read the monitoring guide" [ref=e747] [cursor=pointer]:
+            - /url: /docs/interface-monitoring
+        - generic [ref=e749]:
+          - generic [ref=e750]:
+            - heading "Encrypted backups" [level=3] [ref=e754]
+            - paragraph [ref=e755]: The macOS app uses a Keychain-backed key for encrypted workspace backups and recovery.
+          - link "Read the recovery guide" [ref=e757] [cursor=pointer]:
+            - /url: /docs/storage-and-recovery
+    - generic [ref=e758]:
+      - generic [ref=e760]:
+        - heading "Hands-on guides for DrishtiNet" [level=2] [ref=e761]
+        - paragraph [ref=e762]: Follow the setup guide for your platform and explore every offline security workflow.
+        - link "Open the desktop guide" [ref=e764] [cursor=pointer]:
+          - /url: /docs/desktop-setup
+      - generic [ref=e765]:
+        - generic [ref=e766]:
+          - link "macOS macOS Apple Silicon Build and verify the internal DrishtiNet DMG for Apple Silicon. Read guide" [ref=e767] [cursor=pointer]:
+            - /url: /docs/apple-silicon-build
+            - generic [ref=e768]:
+              - generic [ref=e772]: macOS
+              - heading "macOS Apple Silicon" [level=3] [ref=e773]
+              - paragraph [ref=e774]: Build and verify the internal DrishtiNet DMG for Apple Silicon.
+            - generic [ref=e775]: Read guide
+          - link "Windows Windows x64 tester Build the tester installer and follow the native Windows qualification steps. Read guide" [ref=e777] [cursor=pointer]:
+            - /url: /docs/windows-tester-build
+            - generic [ref=e778]:
+              - generic [ref=e782]: Windows
+              - heading "Windows x64 tester" [level=3] [ref=e783]
+              - paragraph [ref=e784]: Build the tester installer and follow the native Windows qualification steps.
+            - generic [ref=e785]: Read guide
+          - link "Setup Getting started checklist Verify offline startup, local workspace and engine lifecycle. Read guide" [ref=e787] [cursor=pointer]:
+            - /url: /docs/windows-tester-checklist
+            - generic [ref=e788]:
+              - generic [ref=e792]: Setup
+              - heading "Getting started checklist" [level=3] [ref=e793]
+              - paragraph [ref=e794]: Verify offline startup, local workspace and engine lifecycle.
+            - generic [ref=e795]: Read guide
+          - link "Workspace Local desktop workspace Learn how the desktop window reads saved assets and topology. Read guide" [ref=e797] [cursor=pointer]:
+            - /url: /docs/local-workspace
+            - generic [ref=e798]:
+              - generic [ref=e802]: Workspace
+              - heading "Local desktop workspace" [level=3] [ref=e803]
+              - paragraph [ref=e804]: Learn how the desktop window reads saved assets and topology.
+            - generic [ref=e805]: Read guide
+          - link "Monitoring Interface consent Select an interface and understand which counters are recorded. Read guide" [ref=e807] [cursor=pointer]:
+            - /url: /docs/interface-monitoring
+            - generic [ref=e808]:
+              - generic [ref=e812]: Monitoring
+              - heading "Interface consent" [level=3] [ref=e813]
+              - paragraph [ref=e814]: Select an interface and understand which counters are recorded.
+            - generic [ref=e815]: Read guide
+          - link "Capture review CSV import and HTML export Use native file pickers for the capture and report workflows. Read guide" [ref=e817] [cursor=pointer]:
+            - /url: /docs/capture-and-reports
+            - generic [ref=e818]:
+              - generic [ref=e822]: Capture review
+              - heading "CSV import and HTML export" [level=3] [ref=e823]
+              - paragraph [ref=e824]: Use native file pickers for the capture and report workflows.
+            - generic [ref=e825]: Read guide
+          - link "Forecast Model card Understand the inputs, forecast scores and evidence provenance. Read guide" [ref=e827] [cursor=pointer]:
+            - /url: /docs/forecast-model
+            - generic [ref=e828]:
+              - generic [ref=e832]: Forecast
+              - heading "Model card" [level=3] [ref=e833]
+              - paragraph [ref=e834]: Understand the inputs, forecast scores and evidence provenance.
+            - generic [ref=e835]: Read guide
+          - link "Evidence Stored evidence graph Review how recorded topology and coverage inform the Evidence view. Read guide" [ref=e837] [cursor=pointer]:
+            - /url: /docs/evidence-graph
+            - generic [ref=e838]:
+              - generic [ref=e842]: Evidence
+              - heading "Stored evidence graph" [level=3] [ref=e843]
+              - paragraph [ref=e844]: Review how recorded topology and coverage inform the Evidence view.
+            - generic [ref=e845]: Read guide
+          - link "Recovery Storage and recovery Read how encrypted backups and recovered workspace copies work. Read guide" [ref=e847] [cursor=pointer]:
+            - /url: /docs/storage-and-recovery
+            - generic [ref=e848]:
+              - generic [ref=e852]: Recovery
+              - heading "Storage and recovery" [level=3] [ref=e853]
+              - paragraph [ref=e854]: Read how encrypted backups and recovered workspace copies work.
+            - generic [ref=e855]: Read guide
+        - generic [ref=e857]:
+          - button "Previous guide" [ref=e858] [cursor=pointer]
+          - generic [ref=e861]:
+            - button "Go to card 1" [ref=e862] [cursor=pointer]
+            - button "Go to card 2" [ref=e863] [cursor=pointer]
+            - button "Go to card 3" [ref=e864] [cursor=pointer]
+            - button "Go to card 4" [ref=e865] [cursor=pointer]
+            - button "Go to card 5" [ref=e866] [cursor=pointer]
+            - button "Go to card 6" [ref=e867] [cursor=pointer]
+            - button "Go to card 7" [ref=e868] [cursor=pointer]
+            - button "Go to card 8" [ref=e869] [cursor=pointer]
+            - button "Go to card 9" [ref=e870] [cursor=pointer]
+          - button "Next guide" [ref=e871] [cursor=pointer]
+    - generic [ref=e874]:
+      - generic [ref=e876]:
+        - heading "Release resources" [level=2] [ref=e877]
+        - link "View downloads" [ref=e878] [cursor=pointer]:
+          - /url: /docs/downloads
+      - generic [ref=e882]:
+        - link [ref=e883] [cursor=pointer]:
+          - /url: /docs/build-status
+          - generic [ref=e889]:
+            - text: Availability
+            - heading "Feature availability" [level=3] [ref=e890]
+            - paragraph [ref=e891]: Review supported capabilities across macOS, Windows and the web console.
+        - link [ref=e892] [cursor=pointer]:
+          - /url: /docs/feature-parity
+          - generic [ref=e898]:
+            - text: Platforms
+            - heading "Platform matrix" [level=3] [ref=e899]
+            - paragraph [ref=e900]: See how workflows compare across desktop targets and the web console.
+        - link [ref=e901] [cursor=pointer]:
+          - /url: /docs/release-notes
+          - generic [ref=e907]:
+            - text: Release
+            - heading "Desktop release notes" [level=3] [ref=e908]
+            - paragraph [ref=e909]: Read the latest capabilities and updates for DrishtiNet Desktop.
+        - link [ref=e910] [cursor=pointer]:
+          - /url: /docs/native-qualification
+          - generic [ref=e916]:
+            - text: Privacy
+            - heading "Offline privacy & checks" [level=3] [ref=e917]
+            - paragraph [ref=e918]: Learn how local workspaces keep evidence and backups on your device.
+        - link [ref=e919] [cursor=pointer]:
+          - /url: /docs/distribution
+          - generic [ref=e925]:
+            - text: Security
+            - heading "Code signing & updates" [level=3] [ref=e926]
+            - paragraph [ref=e927]: Review installer verification, signing and update delivery.
+        - link [ref=e928] [cursor=pointer]:
+          - /url: /docs/downloads
+          - generic [ref=e934]:
+            - text: Downloads
+            - heading "Desktop installers" [level=3] [ref=e935]
+            - paragraph [ref=e936]: Check public installer availability and verification details.
+    - generic [ref=e939]:
+      - generic [ref=e941]:
+        - heading "Frequently asked questions" [level=2] [ref=e942]
+        - paragraph [ref=e943]: Find answers about installation, local evidence and release testing.
+        - link "Read the desktop guide" [ref=e944] [cursor=pointer]:
+          - /url: /docs/desktop-setup
+      - generic [ref=e948]:
+        - generic [ref=e950]:
+          - button "Installation" [ref=e951] [cursor=pointer]
+          - button "Desktop workflows" [ref=e952] [cursor=pointer]
+          - button "Security & updates" [ref=e953] [cursor=pointer]
+        - generic [ref=e954]:
+          - generic [ref=e956]:
+            - button "Where do I find desktop installers?" [ref=e957] [cursor=pointer]
+            - generic [ref=e960]:
+              - paragraph [ref=e961]: No public desktop installer is listed. Use this page to check availability, or see the platform guides for internal tester builds.
+              - generic [ref=e962]:
+                - link "/docs/downloads" [ref=e963] [cursor=pointer]:
+                  - /url: /docs/downloads
+                - button "Copy link" [ref=e964] [cursor=pointer]: Copy
+          - generic [ref=e969]:
+            - button "Which Macs are supported?" [ref=e970] [cursor=pointer]
+            - generic [ref=e973]:
+              - paragraph [ref=e974]: The internal build targets Apple Silicon. Supported macOS versions are pending clean-machine qualification.
+              - generic [ref=e975]:
+                - link "/docs/platform-scope" [ref=e976] [cursor=pointer]:
+                  - /url: /docs/platform-scope
+                - button "Copy link" [ref=e977] [cursor=pointer]: Copy
+          - generic [ref=e982]:
+            - button "What is available on Windows?" [ref=e983] [cursor=pointer]
+            - generic [ref=e986]:
+              - paragraph [ref=e987]: The Windows x64 tester scope includes the local engine, Inventory, Graph and read-only Diagnostics. Native installer qualification is pending.
+              - generic [ref=e988]:
+                - link "/docs/windows-tester-build" [ref=e989] [cursor=pointer]:
+                  - /url: /docs/windows-tester-build
+                - button "Copy link" [ref=e990] [cursor=pointer]: Copy
+          - generic [ref=e995]:
+            - button "Is there a desktop installer for macOS Intel or Linux?" [ref=e996] [cursor=pointer]
+            - generic [ref=e999]:
+              - paragraph [ref=e1000]: Neither platform has a qualified desktop installer. Teams running the separate web console can use it from a compatible browser.
+              - generic [ref=e1001]:
+                - link "/docs/platform-scope" [ref=e1002] [cursor=pointer]:
+                  - /url: /docs/platform-scope
+                - button "Copy link" [ref=e1003] [cursor=pointer]: Copy
+          - generic [ref=e1008]:
+            - textbox "Ask about DrishtiNet" [ref=e1009]
+            - button "Ask" [ref=e1010] [cursor=pointer]
+    - generic [ref=e1016]:
+      - generic [ref=e1017]:
+        - heading "Open a local workspace. Review your network offline." [level=2] [ref=e1018]: Open a local workspace.Review your network offline.
+        - paragraph [ref=e1019]: Browse stored assets and connections. On Apple Silicon, import a flow CSV and save an HTML workspace report.
+      - generic [ref=e1020]:
+        - generic [ref=e1026]: Desktop builds
+        - paragraph [ref=e1027]: Download the desktop app and explore the documentation.
+        - generic [ref=e1028]:
+          - link "Downloads" [ref=e1029] [cursor=pointer]:
+            - /url: /docs/downloads
+          - link "Read the docs" [ref=e1030] [cursor=pointer]:
+            - /url: /docs/introduction
+    - generic [ref=e1033]:
+      - generic [ref=e1034]:
+        - generic [ref=e1035]:
+          - generic [ref=e1036]:
+            - link "DrishtiNet" [ref=e1037] [cursor=pointer]:
+              - /url: "#hero"
+            - paragraph [ref=e1039]: Local-first desktop workspace for network evidence.Review stored assets, connections and observations offline.
+            - generic [ref=e1040]:
+              - link "Documentation" [ref=e1041] [cursor=pointer]:
+                - /url: /docs/introduction
+              - link "Downloads" [ref=e1043] [cursor=pointer]:
+                - /url: /docs/downloads
+          - generic [ref=e1044]:
+            - link "Desktop guide" [ref=e1045] [cursor=pointer]:
+              - /url: /docs/desktop-setup
+            - generic [ref=e1046]:
+              - link "Platform scope" [ref=e1047] [cursor=pointer]:
+                - /url: /docs/platform-scope
+              - link "Distribution status" [ref=e1048] [cursor=pointer]:
+                - /url: /docs/distribution
+        - generic [ref=e1049]:
+          - generic [ref=e1050]:
+            - generic [ref=e1051]: Desktop
+            - list [ref=e1052]:
+              - listitem [ref=e1053]:
+                - link "Downloads" [ref=e1054] [cursor=pointer]:
+                  - /url: /docs/downloads
+              - listitem [ref=e1055]:
+                - link "macOS Apple Silicon" [ref=e1056] [cursor=pointer]:
+                  - /url: /docs/apple-silicon-build
+              - listitem [ref=e1057]:
+                - link "Windows x64" [ref=e1058] [cursor=pointer]:
+                  - /url: /docs/windows-tester-build
+              - listitem [ref=e1059]:
+                - link "Platform availability" [ref=e1060] [cursor=pointer]:
+                  - /url: /docs/platform-scope
+          - generic [ref=e1061]:
+            - generic [ref=e1062]: Documentation
+            - list [ref=e1063]:
+              - listitem [ref=e1064]:
+                - link "Documentation" [ref=e1065] [cursor=pointer]:
+                  - /url: /docs/introduction
+              - listitem [ref=e1066]:
+                - link "Desktop guide" [ref=e1067] [cursor=pointer]:
+                  - /url: /docs/desktop-setup
+              - listitem [ref=e1068]:
+                - link "Getting started" [ref=e1069] [cursor=pointer]:
+                  - /url: /docs/windows-tester-checklist
+              - listitem [ref=e1070]:
+                - link "Web console" [ref=e1071] [cursor=pointer]:
+                  - /url: /docs/browser-console
+          - generic [ref=e1072]:
+            - generic [ref=e1073]: Workspace
+            - list [ref=e1074]:
+              - listitem [ref=e1075]:
+                - link "Inventory and Graph" [ref=e1076] [cursor=pointer]:
+                  - /url: /docs/local-workspace
+              - listitem [ref=e1077]:
+                - link "Native monitoring" [ref=e1078] [cursor=pointer]:
+                  - /url: /docs/interface-monitoring
+              - listitem [ref=e1079]:
+                - link "CSV import and reports" [ref=e1080] [cursor=pointer]:
+                  - /url: /docs/capture-and-reports
+              - listitem [ref=e1081]:
+                - link "Storage and recovery" [ref=e1082] [cursor=pointer]:
+                  - /url: /docs/storage-and-recovery
+          - generic [ref=e1083]:
+            - generic [ref=e1084]: Product
+            - list [ref=e1085]:
+              - listitem [ref=e1086]:
+                - link "Offline privacy" [ref=e1087] [cursor=pointer]:
+                  - /url: /docs/native-qualification
+              - listitem [ref=e1088]:
+                - link "Feature availability" [ref=e1089] [cursor=pointer]:
+                  - /url: /docs/build-status
+              - listitem [ref=e1090]:
+                - link "Release notes" [ref=e1091] [cursor=pointer]:
+                  - /url: /docs/release-notes
+              - listitem [ref=e1092]:
+                - link "Security & updates" [ref=e1093] [cursor=pointer]:
+                  - /url: /docs/distribution
+      - generic [ref=e1095]:
+        - generic [ref=e1096]: © 2026 DrishtiNet
+        - generic [ref=e1097]: Local-first desktop workspace
+        - generic [ref=e1098]:
+          - link "Feature availability" [ref=e1099] [cursor=pointer]:
+            - /url: /docs/build-status
+          - link "Release notes" [ref=e1100] [cursor=pointer]:
+            - /url: /docs/release-notes
+          - link "Documentation" [ref=e1101] [cursor=pointer]:
+            - /url: /docs/introduction
+      - button "Copy desktop setup command" [ref=e1110] [cursor=pointer]:
+        - generic [ref=e1114]:
+          - generic [ref=e1115]: Copy desktop setup
+          - generic [ref=e1116]: Copied
